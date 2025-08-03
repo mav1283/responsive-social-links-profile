@@ -1,13 +1,18 @@
 body{
+  display: flex;
+  place-content: center;
+  padding: 24px;
+  background-color: var(--grey-900);
+  font-family: 'Inter', 'sans-seriff';
+  line-height: 1.5;
+}
+
+main{
   min-height: 100dvh;
   min-height: 100vh;
   display: grid;
   gap: 24px;
   place-items: center;
-  padding: 24px;
-  background-color: var(--grey-900);
-  font-family: 'Inter', 'sans-seriff';
-  line-height: 1.5;
 }
 
 .card{
@@ -70,6 +75,15 @@ body{
       font-size: var(--text-preset-2);
       font-weight: var(--bold);
       transition: color 0.5s ease-in-out;
+      .sr-only {
+        position: absolute;
+        width: 1px; height: 1px;
+        padding: 0; margin: -1px;
+        overflow: hidden;
+        clip: rect(0,0,0,0);
+        white-space: nowrap;
+        border: 0;
+      }
     }
   }
 }
