@@ -27,8 +27,8 @@ This is a solution to the [Social links profile challenge on Frontend Mentor](ht
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [https://github.com/mav1283/responsive-social-links-profile](https://github.com/mav1283/responsive-social-links-profile)
+- Live Site URL: [https://mav1283.github.io/responsive-social-links-profile/](https://mav1283.github.io/responsive-social-links-profile/)
 
 ## My process
 
